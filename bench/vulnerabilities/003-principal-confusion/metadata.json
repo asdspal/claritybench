@@ -1,0 +1,27 @@
+{
+  "id": "003",
+  "name": "misuse-of-tx-sender-vs-contract-caller",
+  "display_name": "Misuse of tx-sender vs contract-caller",
+  "type": "principal",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "principal-model",
+    "authorization",
+    "caller-context",
+    "composability"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Privileged function checks tx-sender instead of contract-caller",
+    "Authorization logic does not match intended immediate-caller trust boundary",
+    "State mutation or transfer occurs after principal check using tx-sender"
+  ]
+}
+

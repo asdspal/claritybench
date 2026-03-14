@@ -1,0 +1,27 @@
+{
+  "id": "009",
+  "name": "reentrancy-via-trait-dispatch",
+  "display_name": "Reentrancy via trait dispatch",
+  "type": "reentrancy",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "trait-dispatch",
+    "checks-effects-interactions",
+    "callback",
+    "vault"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "contract-call? to trait occurs before balance/state decrement",
+    "External callback can re-enter function that reads stale map/var state",
+    "Withdraw/settlement flow updates critical state after external interaction"
+  ]
+}
+

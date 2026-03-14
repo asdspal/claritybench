@@ -1,0 +1,27 @@
+{
+  "id": "001",
+  "name": "missing-authorization-check-on-admin-functions",
+  "display_name": "Missing Authorization Check on Admin Functions",
+  "type": "access-control",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "admin",
+    "authorization",
+    "state-mutation",
+    "principal-model"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Public function mutates admin-controlled config without asserts! caller check",
+    "Missing contract-caller/admin equality guard before var-set on privileged variable",
+    "Fee recipient, treasury address, or role map update path callable by arbitrary principal"
+  ]
+}
+

@@ -1,0 +1,27 @@
+{
+  "id": "010",
+  "name": "contract-owner-stored-in-modifiable-data-var",
+  "display_name": "Contract owner stored in modifiable data var",
+  "type": "access-control",
+  "severity": "critical",
+  "clarity_version": "2",
+  "tags": [
+    "admin-key",
+    "privilege-escalation",
+    "ownership",
+    "state-integrity"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Admin/owner principal var-set without prior caller authorization",
+    "Public function can rotate privileged authority root",
+    "Role-guarded functions depend on mutable admin var writable by arbitrary caller"
+  ]
+}
+

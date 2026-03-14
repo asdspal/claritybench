@@ -1,0 +1,27 @@
+{
+  "id": "007",
+  "name": "not-checking-stx-transfer-return-value",
+  "display_name": "Not checking stx-transfer? return value",
+  "type": "return-value",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "stx-transfer",
+    "response-handling",
+    "escrow",
+    "state-consistency"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "stx-transfer? called without try!/unwrap!/match",
+    "State updates occur after unchecked STX transfer attempt",
+    "Function can return (ok ...) even when payment path may return (err ...)"
+  ]
+}
+

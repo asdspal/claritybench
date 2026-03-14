@@ -1,0 +1,27 @@
+{
+  "id": "005",
+  "name": "missing-owner-check-on-ft-mint",
+  "display_name": "Missing owner check on ft-mint?",
+  "type": "authorization",
+  "severity": "critical",
+  "clarity_version": "2",
+  "tags": [
+    "minting",
+    "token-supply",
+    "access-control",
+    "principal-model"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Public function calls ft-mint? without admin/owner asserts!",
+    "Mint path validates amount/state but not caller authority",
+    "Supply-changing operation reachable by arbitrary principal"
+  ]
+}
+

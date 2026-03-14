@@ -1,0 +1,27 @@
+{
+  "id": "008",
+  "name": "map-entries-modifiable-by-wrong-principal",
+  "display_name": "Map entries modifiable by wrong principal",
+  "type": "authorization",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "map-set",
+    "authorization",
+    "allowance",
+    "principal-model"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "map-set authorization check compares caller to non-owner key field",
+    "Caller can modify records keyed by another principal",
+    "Approval/role map mutation lacks owner-bound principal assertion"
+  ]
+}
+

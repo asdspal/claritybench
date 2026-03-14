@@ -1,0 +1,27 @@
+{
+  "id": "004",
+  "name": "insufficient-post-conditions-on-token-transfers",
+  "display_name": "Insufficient post-conditions on token transfers",
+  "type": "post-condition",
+  "severity": "medium",
+  "clarity_version": "2",
+  "tags": [
+    "post-conditions",
+    "transfer-flow",
+    "state-consistency",
+    "settlement"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Transfer result not enforced before settlement state updates",
+    "Protocol comments rely on post-conditions instead of response checks",
+    "State mutation after unchecked stx-transfer?/ft-transfer?/nft-transfer?"
+  ]
+}
+

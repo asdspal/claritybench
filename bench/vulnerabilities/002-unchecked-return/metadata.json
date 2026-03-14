@@ -1,0 +1,27 @@
+{
+  "id": "002",
+  "name": "ignoring-err-return-values-from-contract-calls",
+  "display_name": "Ignoring (err) Return Values from Contract Calls",
+  "type": "return-value",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "response-handling",
+    "contract-call",
+    "state-consistency",
+    "audit-pattern"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "contract-call? result is not wrapped by try!/unwrap!/match",
+    "ignored response followed by transfer or state mutation",
+    "function returns (ok ...) even when dependency can return (err ...)"
+  ]
+}
+

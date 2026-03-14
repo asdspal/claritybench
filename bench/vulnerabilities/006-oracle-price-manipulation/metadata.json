@@ -1,0 +1,27 @@
+{
+  "id": "006",
+  "name": "no-staleness-check-on-price-oracle-data",
+  "display_name": "No staleness check on price oracle data",
+  "type": "oracle",
+  "severity": "high",
+  "clarity_version": "2",
+  "tags": [
+    "oracle",
+    "price-feed",
+    "staleness",
+    "risk-engine"
+  ],
+  "affects": [
+    "defi",
+    "token",
+    "general"
+  ],
+  "source": "synthetic",
+  "date_added": "2026-03-14",
+  "detection_hints": [
+    "Price oracle value consumed without freshness or age bound check",
+    "No assertion comparing block-height to oracle update height/timestamp",
+    "Risk-sensitive state update directly after oracle read-price/get-price call"
+  ]
+}
+
